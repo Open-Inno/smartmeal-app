@@ -1,0 +1,6 @@
+{
+  "name": "SmartMeal",
+  "description": "Solution connectée de gestion de réfrigérateur, télémétrie ESP32 et recettes anti-gaspi de l'écosystème LifeStyle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
